@@ -1,0 +1,52 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large source and generated data
+data/raw/
+data/interim/
+data/processed/
+downloads/
+outputs/*
+!outputs/.gitkeep
+*.SAFE/
+*.zip
+*.dim
+*.data/
+*.tif
+*.tiff
+*.img
+*.hdr
+*.parquet
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+
+# YOLO outputs and weights
+runs/
+predictions/
+*.pt
+!models/weights/dark-vessel-yolov11s-best.pt
+*.onnx
